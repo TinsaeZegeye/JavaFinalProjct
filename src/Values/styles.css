@@ -1,0 +1,135 @@
+/* Market page styling */
+.search-box {
+    -fx-background-color: #f0f0f0;
+    -fx-effect: dropShadow(three-pass-box, rgba(0, 0, 0, 0.1), 10.0, 0.0, 0.0, 10.0);
+    -fx-background-radius: 90;
+    -fx-border-radius: 90;
+}
+
+.transparent {
+    -fx-background-color: rgba(0, 0, 0, 0);
+}
+
+.market-button {
+    -fx-background-color: #123456;
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-opacity: 0.8;
+}
+
+.market-button:hover {
+    -fx-opacity: 1;
+    -fx-cursor: hand;
+}
+
+.left-bar {
+    -fx-background-color: #123456;
+}
+
+.chosen-electronics {
+    -fx-background-color: #d3d3df;
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-effect: dropShadow(three-pass-box, rgba(0, 0, 0, 0.1), 10.0, 0.0, 0.0, 10.0);
+}
+
+.chosen-electronics:hover {
+    -fx-cursor: hand;
+}
+
+.right-bar {
+    -fx-background-color: #d3d3df;
+}
+
+.free-delivery-card {
+    -fx-background-color: #f0f0f0;
+    -fx-background-radius: 30;
+    -fx-border-radius: 30;
+}
+
+.shopping-online-card {
+    -fx-background-color: #123456;
+    -fx-background-radius: 30;
+    -fx-border-radius: 30;
+}
+
+/* Items Styling */
+
+.electronics-items {
+    -fx-background-color: #123456;
+    -fx-background-radius: 20;
+    -fx-border-radius: 20;
+}
+
+.electronics-items:hover {
+    -fx-cursor: hand;
+}
+
+.add-btn {
+    -fx-background-color: #d3d3df;
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-opacity: 0.8;
+}
+
+.add-btn:hover {
+    -fx-opacity: 1;
+    -fx-cursor: hand;
+}
+
+/* Welcome screen styling */
+.home-button {
+    -fx-background-color: #1f2c6f;
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-text-fill: #f0f0f0;
+    -fx-padding: 5 10 5 10;
+    -fx-opacity: 0.7;
+}
+
+.home-button:hover {
+    -fx-cursor: hand;
+    -fx-opacity: 1;
+}
+
+/* Order Page Styling */
+.container {
+    -fx-background-color: #d3d3df;
+}
+
+/* Input Fields Styling*/
+.input-field {
+    -fx-background-color: transparent;
+    -fx-border-width: 0 0 2 0;
+    -fx-border-style: solid;
+    -fx-border-color: #123456;
+}
+
+/* Out of Stock styling*/
+.out-of-stock {
+    -fx-opacity: 0.8;
+}
+
+.cart-icon {
+    -fx-background-color: #f0f0f0;
+    -fx-background-radius: 50%;
+    -fx-border-radius: 50%;
+    -fx-cursor: hand;
+    -fx-opacity: 0.7;
+}
+
+.cart-icon:hover {
+    -fx-opacity: 1;
+}
+
+/* Search and Reset Buttons */
+.search-reset-button {
+    -fx-background-color: #d3d3df;
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-opacity: 0.7;
+    -fx-cursor: hand;
+}
+.search-reset-button:hover {
+    -fx-opacity: 1;
+}

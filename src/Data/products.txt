@@ -1,0 +1,24 @@
+1,Power Bank,Anker PowerCore 20000mAh,6000.00,16,/Images/anker_powercore_20000.jpeg,N/A,20000mAh,Used
+2,Wireless Earbuds,Apple AirPods Pro 2,1400.00,10,/Images/apple_airpods_pro2.jpeg,N/A,6hrs,New
+3,Smart Watch,Apple Watch SE,5999.00,10,/Images/apple_watch_se.jpeg,32GB,18hrs,Used
+4,Computer Monitor,Dell UltraSharp 27,15000.00,6,/Images/dell_ultrasharp_27.jpeg,N/A,N/A,Refurbished
+5,Laptop,Dell XPS 13,50000.00,5,/Images/dell_xps13.jpeg,1TB SSD,86Wh,Used
+6,Laptop,HP Pavilion 15,30000.00,8,/Images/hp_pavilion_15.jpeg,512GB SSD,45Wh,Used
+7,Smartphone,Samsung Galaxy A32,25000.00,10,/Images/samsung_galaxy_a32.jpeg,128GB,5000mAh,Used
+8,Tablet,Samsung Galaxy Tab A8,10499.00,7,/Images/samsung_tab_a8.jpeg,64GB,8hrs,Used
+9,Keyboard,Logitech K380 Bluetooth,1500.00,25,/Images/logitech_k380.jpeg,N/A,N/A,New
+10,Mouse,Logitech M330 Silent Plus,800.00,30,/Images/logitech_m330.jpeg,N/A,N/A,New
+11,Headphones,Sony WH-CH510,400.00,18,/Images/sony_whch510.jpeg,N/A,35hrs,Used
+12,USB Drive,SanDisk Cruzer Blade,200.00,40,/Images/sandisk_128gb.jpeg,128GB,N/A,New
+13,External Hard Drive,Seagate Portable 1TB,6000.00,14,/Images/seagate_1tb.jpeg,1TB,N/A,Used
+14,Webcam,Logitech C270 HD,2800.00,20,/Images/logitech_c270.jpeg,N/A,N/A,Used
+15,Charger,UGREEN 65W USB-C Charger,500.00,22,/Images/ugreen_65w.jpeg,N/A,65W,New
+16,Bluetooth Speaker,JBL Go 3,250.00,17,/Images/jbl_go3.jpeg,N/A,N/A,Used
+17,Power Strip,Orico 6 Outlet Power Strip,600.00,30,/Images/orico_power_strip.jpeg,N/A,N/A,New
+18,Gaming Headset,HyperX Cloud Stinger,1200.00,14,/Images/hyperx_cloud_stinger.jpeg,N/A,N/A,Used
+19,Charger Cable,Lightning to USB Cable 1m,200.00,30,/Images/lightning_to_usb_cable_1m.jpeg,N/A,N/A,New
+20,Charger Cable,USB-C to Lightning Cable 1m,150.00,22,/Images/usb_c_to_lightning_cable_1m.jpeg,N/A,N/A,New
+21,Phone Stand,Foldable Phone Stand,500.00,28,/Images/foldable_phone_stand.jpeg,N/A,N/A,New
+22,PWR Strip,3-Outlet Extension Power Strip,650.00,32,/Images/3_outlet_power_strip.jpeg,N/A,N/A,New
+23,Car Charger,Baseus Dual USB Car Charger,500.00,15,/Images/baseus_dual_usb_car_charger.jpeg,N/A,N/A,New
+24,PC Stand,Adjustable Laptop Stand,1100.00,20,/Images/adjustable_laptop_stand.jpeg,N/A,N/A,New
